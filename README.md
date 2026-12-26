@@ -146,3 +146,7 @@ ros2 launch at_nav2 at_nav_gazebo.launch.py
 - LiDAR `frame_id` 与 URDF 统一
 - 生成 `.pbstream` 地图
 - 接入里程计 `/odom`
+
+## License / 许可证
+
+Project-owned original material: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). See [license scope](LICENSE-SCOPE.md) for exclusions, third-party terms, and prior grants.

@@ -5,7 +5,7 @@
   <version>0.0.1</version>
   <description>Gazebo simulation environment for AGT competition robot</description>
   <maintainer email="funfun@todo.email">funfun</maintainer>
-  <license>Apache-2.0</license>
+  <license>LicenseRef-MITNC-1.0</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 
